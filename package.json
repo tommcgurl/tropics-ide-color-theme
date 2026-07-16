@@ -1,0 +1,38 @@
+{
+  "name": "tropics-theme",
+  "displayName": "Tropics",
+  "description": "A tropical scenery-inspired theme for VS Code and Cursor — sun-drenched palms by day, sunset silhouettes by night.",
+  "version": "1.2.0",
+  "publisher": "tommcgurl",
+  "icon": "icon.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "tropical",
+    "light",
+    "dark",
+    "typescript",
+    "rust",
+    "python"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tropics Light",
+        "uiTheme": "vs",
+        "path": "./themes/tropics-light.json"
+      },
+      {
+        "label": "Tropics Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tropics-dark.json"
+      }
+    ]
+  }
+}

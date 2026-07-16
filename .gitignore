@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Packaged extension
+*.vsix
+
+# Private publish notes
+PUBLISH.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env / secrets
+.env
+.env.*
+
+# Editor / tooling
+*.swp
+*.swo
+*~
+.idea/
+
+# Test / coverage
+.vscode-test/
+coverage/
