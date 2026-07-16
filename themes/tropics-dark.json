@@ -121,7 +121,7 @@
     "terminal.ansiBrightBlue": "#C9B3E8",
     "terminal.ansiBrightMagenta": "#E892B8",
     "terminal.ansiBrightCyan": "#F0A0C8",
-    "terminal.ansiBrightWhite": "#FFFFFF",
+    "terminal.ansiBrightWhite": "#F7E9F0",
     "breadcrumb.background": "#1A0B16",
     "breadcrumb.foreground": "#7A607E",
     "breadcrumb.focusForeground": "#E0D0DA",
