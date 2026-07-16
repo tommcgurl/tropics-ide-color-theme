@@ -9,6 +9,10 @@
   "engines": {
     "vscode": "^1.60.0"
   },
+  "scripts": {
+    "dev": "cursor --extensionDevelopmentPath=\"$PWD\" --new-window samples",
+    "dev:code": "code --extensionDevelopmentPath=\"$PWD\" --new-window samples"
+  },
   "categories": [
     "Themes"
   ],

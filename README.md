@@ -47,10 +47,18 @@ Optimized for **TypeScript**, **Rust**, and **Python**, with full support for:
 
 ### Option 1 — Local development (recommended for testing)
 
-1. Open this folder in Cursor
-2. Press `F5` to launch the Extension Development Host
-3. In the new window, open **Command Palette** → **Preferences: Color Theme**
-4. Select **Tropics Light** or **Tropics Dark**
+```bash
+npm run dev
+```
+
+That opens a new Cursor window with this theme loaded and the `samples/` folder ready for preview. Then:
+
+1. **Command Palette** → **Preferences: Color Theme**
+2. Select **Tropics Light** or **Tropics Dark**
+
+After editing a theme JSON file, reload that window (**Developer: Reload Window**) to see changes.
+
+For VS Code instead of Cursor: `npm run dev:code`
 
 ### Option 2 — Install from folder
 
